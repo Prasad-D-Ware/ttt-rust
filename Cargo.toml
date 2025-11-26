@@ -1,0 +1,6 @@
+[workspace]
+resource = 1
+members = ["backend","db"]
+
+
+[workspace.dependencies]
